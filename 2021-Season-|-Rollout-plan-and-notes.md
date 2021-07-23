@@ -1,5 +1,7 @@
 **July 23rd Update:** We are very close now.  I'm putting some finishing touches on managing rosters, then we are good to go.  I hope to turn on all features in live no later than July 24th.
 
+---
+
 Hi everyone, thanks for using 110 Yards this year.
 
 I'd like to provide a little background on the project, and where it's at for the 2021 season.
