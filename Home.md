@@ -65,6 +65,10 @@ The following tie breakers are used, in this order:
 4. Random selection
 
 <a name="discord"></a>
-## Discord integration
+## How do I set up the Discord integration?
 
-TODO
+Follow the Discord instructions here to obtain a web hook URL: https://support.discord.com/hc/en-us/articles/228383668-Intro-to-Webhooks
+
+Paste the web hook URL into the text box in your league settings, enable the notifications your league wants to receive, and save your league options.
+
+You can use the "Send a test notification" button at any time to ensure the integration is working.
