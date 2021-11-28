@@ -29,7 +29,7 @@ Waivers are used on this site as the method for adding players shortly after all
 
 Bids are hidden from other teams, and bids of $0 are allowed (so you can always bid, even if you use up your entire waiver budget)
 
-At the end of waivers, the site will assign sort all of the bids from highest to lowest, then assign that player to the winning bidder's roster. In the case of a tie, the team with the highest waiver priority will win.
+At the end of waivers, the site will assign sort all of the bids from highest to lowest, then assign that player to the winning bidder's roster. In the case of a tie, the team with the highest [waiver priority](#waiver-priority) will win.
 
 Bids can fail for several reasons:
 
@@ -42,3 +42,23 @@ Bids can fail for several reasons:
 It's ok to make multiple bids which can't possibly work together, as a sort of back up plan. For example, you bid $5 on Player A, dropping Player C. Then you bid $4 on Player B, also dropping Player C. If you win the bid on Player A, your bid on player B will fail because C is no longer on your roster. If you lose the bid on Player A, you might still win the bid on Player B.
 
 Your pending waiver bids and the results from your past waiver bids can be seen on your roster page.
+
+<a name="waiver-priority"></a>
+## Waiver priority? What's that?
+League rankings at the end of the week are used to assign waiver priority. The team with the worst record (in the case of a tie, tie breakers will be used) gets the highest waiver priority, and so on down the list.
+
+Each time a team wins a waiver bid, they are moved to the bottom of the waiver priority list.
+
+E.g. Bob and Joe both bid $5 on the same two players. Bob has the worst record in his league, so his $5 for player 1 is accepted. Next, when the system looks at their bids on player 2, they are tied again, but now Joe has higher waiver priority, so his bid for player 2 is accepted.
+
+Tie breakers
+Rankings are calculated using the same "points" method as the CFL users. 2 points for a win, 1 point for a tie.
+
+Tie breakers are used to calculate rankings in the league if win-loss alone isn't enough.
+
+The following tie breakers are used, in this order:
+
+1. Total wins
+2. Player points for
+3. Player points differential (points for - points against)
+4. Random selection
