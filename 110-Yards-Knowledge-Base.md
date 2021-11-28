@@ -45,13 +45,14 @@ Your pending waiver bids and the results from your past waiver bids can be seen 
 
 <a name="waiver-priority"></a>
 ## Waiver priority? What's that?
-League rankings at the end of the week are used to assign waiver priority. The team with the worst record (in the case of a tie, tie breakers will be used) gets the highest waiver priority, and so on down the list.
+League rankings at the end of the week are used to assign waiver priority. The team with the worst record (in the case of a tie, [tie breakers](#tie-breakers) will be used) gets the highest waiver priority, and so on down the list.
 
 Each time a team wins a waiver bid, they are moved to the bottom of the waiver priority list.
 
 E.g. Bob and Joe both bid $5 on the same two players. Bob has the worst record in his league, so his $5 for player 1 is accepted. Next, when the system looks at their bids on player 2, they are tied again, but now Joe has higher waiver priority, so his bid for player 2 is accepted.
 
-Tie breakers
+<a name="tie-breakers"></a>
+## Tie breakers
 Rankings are calculated using the same "points" method as the CFL users. 2 points for a win, 1 point for a tie.
 
 Tie breakers are used to calculate rankings in the league if win-loss alone isn't enough.
