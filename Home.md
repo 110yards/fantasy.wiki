@@ -71,7 +71,7 @@ If you enable and configure Discord notifications, 110 yards will send messages 
 
 The following events are available:
 - Draft events: send a message when a player is drafted, or the commissioner undoes a pick.
-- Add/drops: send a message when a player is added or dropped
+- Transactions: send a message when a player is added or dropped
 - Waivers: send a message when waivers are complete, reporting which players were claimed
 - End of week: send a weekly recap message after the results have been calculated
 
