@@ -63,3 +63,8 @@ The following tie breakers are used, in this order:
 2. Player points for
 3. Player points differential (points for - points against)
 4. Random selection
+
+<a name="discord"></a>
+## Discord integration
+
+TODO
