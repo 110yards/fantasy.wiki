@@ -65,7 +65,15 @@ The following tie breakers are used, in this order:
 4. Random selection
 
 <a name="discord"></a>
-## How do I set up the Discord integration?
+## What does the discord integration do?
+
+If you enable and configure Discord notifications, 110 yards will send messages to your Discord server when certain events occur.
+
+The following events are available:
+- Draft events: send a message when a player is drafted, or the commissioner undoes a pick.
+- Add/drops: send a message when a player is added or dropped
+- Waivers: send a message when waivers are complete, reporting which players were claimed
+- End of week: send a weekly recap message after the results have been calculated
 
 Follow the Discord instructions here to obtain a web hook URL: https://support.discord.com/hc/en-us/articles/228383668-Intro-to-Webhooks
 
