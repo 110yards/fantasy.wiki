@@ -1,0 +1,44 @@
+# Frequently Asked Questions
+
+## Why does 110 yards use sign in links?
+
+Passwords are insecure, and I don't want it to be my fault that your password is exposed if my provider (Google) is compromised.
+
+With password-less sign in, all you have to remember is your email.
+
+## Why does 110 yards use social media providers to sign in?
+
+So-called "Social login" or "3rd party login" is a quick an easy way to reduce the number of passwords that users need to remember.
+
+Using 3rd party login does not give 110 yards access to post on your behalf.
+
+3rd party login providers share the following information with 110yards:
+
+* Your full name
+* Your email address
+
+## When and why do players get locked? When do they get unlocked?
+Players are locked at the beginning of their team's game for the week. Players whose team is on bye will be locked once the last game of the week has started
+
+All players remain locked until the last game of the week has completed, at which point, they become eligible for a [waiver bid](#waivers). After waivers are processed, all players are unlocked until games start again.
+
+<a name="waivers"></a>
+## Waivers
+
+Waivers are used on this site as the method for adding players shortly after all games for the week have ended. Rather than making it a race to get the player who had the big week, while waivers are active, teams must place bids on available players.
+
+Bids are hidden from other teams, and bids of $0 are allowed (so you can always bid, even if you use up your entire waiver budget)
+
+At the end of waivers, the site will assign sort all of the bids from highest to lowest, then assign that player to the winning bidder's roster. In the case of a tie, the team with the highest waiver priority will win.
+
+Bids can fail for several reasons:
+
+* You get out bid by another manager
+* You bid the same as another manager, but that manager has a worse record than you and wins on priority
+* You bid the same as another manager, have higher priority to start than that manager, but have already won another bid, so your priority is lower now
+* You don't select a drop player, and you have no room on your roster (maybe because you won another bid)
+* You do select a drop player, but that player is no longer on your roster (maybe because you had two bids with him as the drop player)
+
+It's ok to make multiple bids which can't possibly work together, as a sort of back up plan. For example, you bid $5 on Player A, dropping Player C. Then you bid $4 on Player B, also dropping Player C. If you win the bid on Player A, your bid on player B will fail because C is no longer on your roster. If you lose the bid on Player A, you might still win the bid on Player B.
+
+Your pending waiver bids and the results from your past waiver bids can be seen on your roster page.
