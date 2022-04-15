@@ -17,3 +17,7 @@ Click the button to renew your league.
 When you renew a league, the league will be enabled for 2022 and all stats, scores, rosters, and results will be reset.  Your settings will remain from 2021, as will all of the managers who have access to your league. (If you wish to replace a manager in your league, you can do it before the draft starts by using the "Manage Teams" function in the Commissioner settings).
 
 Past season summaries will not be removed; eventually users will be able to view historical results for leagues which have played multiple seasons.
+
+Leagues which did not complete the draft in the previous season will not be available to renew unless they were renewed in a previous season.
+
+Leagues are not deleted currently, but may be in the future if they are inactive.
