@@ -80,3 +80,7 @@ Follow the Discord instructions here to obtain a web hook URL: https://support.d
 Paste the web hook URL into the text box in your league settings, enable the notifications your league wants to receive, and save your league options.
 
 You can use the "Send a test notification" button at any time to ensure the integration is working.
+
+## Continuing a league for multiple seasons
+
+If your league was active in a past season, then it will be available for the commissioner to re-activate for the upcoming season. See this article for more information: https://github.com/mdryden/110yards/wiki/Renewing-a-league
