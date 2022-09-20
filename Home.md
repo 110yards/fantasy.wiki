@@ -64,6 +64,10 @@ The following tie breakers are used, in this order:
 3. Player points differential (points for - points against)
 4. Random selection
 
+### Playoff tie breakers
+
+In the unlikely event of a tie during a playoff matchup, the team with the better rank during the regular season will advance (eg: the #1 team would win any tied playoff matchup, the #2 seed would win against all but the #1 seed, etc).
+
 <a name="discord"></a>
 ## What does the discord integration do?
 
