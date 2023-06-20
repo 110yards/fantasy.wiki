@@ -22,6 +22,21 @@ Players are locked at the beginning of their team's game for the week. Players w
 
 All players remain locked until the last game of the week has completed, at which point, they become eligible for a [waiver bid](#waivers). After waivers are processed, all players are unlocked until games start again.
 
+<a name="end-of-week"></a>
+## When does the week end?  When are results calculated and when do waivers start/end?
+
+Each day at 8AM central time a task is run called "end of day".  The end of day job checks to see if any of the weekly tasks need to be run and triggers them if necessary.
+
+The week ends once 24 hours have passed since the beginning of the last game of the week (the 24 hour window is to ensure that any late stat corrections are captured for the last game). In practice, this generally means around 36 hours after the last game of the week, assuming it's an evening game.
+
+At the end of the week, results are calculated, players are unlocked and waivers are enabled.
+
+Waivers are run the next day when the 8AM job runs again (24 hours later).
+
+**Example week where the last game of the week is Sunday at 4PM**
+* Tuesday @ 8AM Central - Results calculated, players unlocked, results calculated
+* Wednesday @ 8AM Central - Waivers calculated, players freely available
+
 <a name="waivers"></a>
 ## Waivers
 
