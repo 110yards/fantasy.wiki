@@ -1,5 +1,3 @@
-# Adjusting matchup results (commissioners only)
-
 Sometimes things don't go right.  Maybe the administrator (me) messed up.  Maybe a manager was unable to access the site in time to make a change, and the commissioner (you) have decided to give them a free pass.  Maybe the stats source is missing someone or has something wrong. Who knows - these things happen and you want to make it right.
 
 Well, now you can.
