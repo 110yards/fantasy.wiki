@@ -103,3 +103,7 @@ You can use the "Send a test notification" button at any time to ensure the inte
 ## Continuing a league for multiple seasons
 
 If your league was active in a past season, then it will be available for the commissioner to re-activate for the upcoming season. See this article for more information: https://github.com/mdryden/110yards/wiki/Renewing-a-league
+
+## Something went wrong, how can I adjust the results of a matchup?
+
+Commissioners can do this from the matchup page after the week has completed - [click here](https://github.com/110yards/fantasy/wiki/Adjusting-matchup-results) to see detailed instructions.
